@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dog Gallery — Dark UI</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>Dog Gallery 🐶</h1>
+      <div class="controls">
+        <button id="newDogBtn" class="btn accent">Get Random Dog</button>
+      </div>
+    </header>
+
+    <section class="viewer card" id="viewerCard">
+      <div class="viewer-image-wrap">
+        <img id="dogImage" alt="Random dog" src="" />
+      </div>
+      <div class="viewer-actions">
+        <button id="saveFavBtn" class="btn accent">Save to Favorites</button>
+        <button id="replaceBtn" class="btn">Replace Image</button>
+      </div>
+    </section>
+
+    <section class="favorites card">
+      <h2>Favorites</h2>
+      <div id="favoritesGrid" class="grid"></div>
+    </section>
+  </main>
+
+  <!-- Edit modal (hidden by default) -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-panel">
+      <h3>Edit Favorite</h3>
+      <label>
+        Nickname
+        <input id="nickInput" type="text" placeholder="Type a nickname (optional)"/>
+      </label>
+      <div class="modal-actions">
+        <button id="saveEditBtn" class="btn accent">Save</button>
+        <button id="cancelEditBtn" class="btn">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
